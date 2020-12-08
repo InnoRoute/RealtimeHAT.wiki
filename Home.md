@@ -4,5 +4,5 @@ Welcome to the RealtimeHAT wiki!
 
 # Documentation
 * work in progress, please consider  https://innoroute.com/download/systemdescription/
-* To power-on your new RT-HAT follow the [First Steps](First-Steps.md) section.
+* To power-on your new RT-HAT follow the [First Steps](https://github.com/InnoRoute/RealtimeHAT/wiki/First-Steps) section.
 
