@@ -1,1 +1,5 @@
-content coming soon
+First Steps with your Realtime-HAT
+===
+#Before you Start
+
+#Mech
