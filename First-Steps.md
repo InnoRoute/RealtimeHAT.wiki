@@ -31,8 +31,12 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
 * Bootup your Raspberry4 and login via ssh using `pi:raspberry` password. (The Raspberry is DHCP-client on eth0(don't use the HAT for Ethernet now!))
 * Change your password!
 * Run `/usr/share/InnoRoute/INR_selftest.sh` to bringup your HAT
+    * This script will load a selftest configuration to t    
+
+# FPGA configuration update
+* run `/usr/share/InnoRoute/INR_update_bitstream.sh`
     * the script will read your FPGA's id and download the newest FPGA configuration from https://github.com/InnoRoute/RT-HAT-FPGA
-    * the FPGA will configure your FPGA and run some selftest
+    * the FPGA will be configured with the new file
     
     
 # Updating
