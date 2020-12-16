@@ -39,4 +39,4 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
     * the FPGA will be configured with the new file
      
 # Next Steps
-* To learn how to use your RT-HAT see [Using-the-RT-HAT].
+* To learn how to use your RT-HAT see [Using-the-RT-HAT](https://github.com/InnoRoute/RealtimeHAT/wiki/Using-the-RT-HAT).
