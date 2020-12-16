@@ -1,3 +1,7 @@
 Integrating the RT-HAT tools into an common RaspberryOS-Image
 ===
-tbd
+```
+git clone git@github.com:InnoRoute/RealtimeHAT.git
+cd RealtimeHAT
+./install.sh
+```
