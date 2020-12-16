@@ -1,3 +1,3 @@
-Integrating the RT-HAT tools into an common RaspberryOS-Image
+Work with the RealTime-HAT
 ===
 tbd
