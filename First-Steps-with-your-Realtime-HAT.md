@@ -1,5 +1,3 @@
-First Steps with your Realtime-HAT
-===
 # Before you Start
 * The Realtime-HAT provides an Artix-FPGA with 3 Ethernetports and RaspberryPI Pinheader.
 * The development of Software for the RT-HAT is currently done for Raspberry version 4. The provided software will not work with other Raspberry-Versions. (feel free to port the code ;) )
