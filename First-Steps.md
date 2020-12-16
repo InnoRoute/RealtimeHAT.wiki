@@ -36,7 +36,7 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
     
     
 # Updating
-* the script `/usr/share/InnoRoute/INR_update_bits` will download the newest FPGA configuration for your board, use `-r` to selct an other release from https://github.com/InnoRoute/RT-HAT-FPGA
+* the script `/usr/share/InnoRoute/INR_update_bitstream.sh` will download the newest FPGA configuration for your board, use `-r` to selct an other release from https://github.com/InnoRoute/RT-HAT-FPGA
     
 # Next Steps
 * To learn how to use your RT-HAT see [Using-the-RT-HAT].
