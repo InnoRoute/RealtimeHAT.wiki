@@ -22,7 +22,7 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
 * Download the current RT-HAT reference image from the InnoRoute website: https://my.hidrive.com/share/3ugldbuowd
     * To include the RT-HAT tools into an common RaspberryOS-Image follow the Steps in [Packet-install](https://github.com/InnoRoute/RealtimeHAT/wiki/Packet-install)
 * Flash the Software image to an SD-card and mount it in you Raspberry with attached RT-HAT
-* Poweron your Raspberry, please note to use an USB-C-Powersource with minimum 15W and low ripple, the quality of the Power-source and the USB-cable can affect your setup negatively.
+* Poweron your Raspberry, please note to use an USB-C-Powersource with minimum 10W and low ripple, the quality of the Power-source and the USB-cable can affect your setup negatively.
     
 # Firstboot
     
