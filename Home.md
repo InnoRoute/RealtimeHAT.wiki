@@ -1,7 +1,7 @@
 # Welcome to the Real-Time HAT™ wiki!
 
 **## Content**
-* [Welcome](https://github.com/InnoRoute/RealtimeHAT/wiki/Welcome-to-the-RealtimeHAT-wiki)
+* [Welcome](https://github.com/InnoRoute/RealtimeHAT/wiki/Welcome-to-the-RealTime-HAT-wiki)
 * [First Steps with your Real-Time HAT™](https://github.com/InnoRoute/RealtimeHAT/wiki/First-Steps-with-your-Realtime-HAT)
 <br />First Steps for setting up you RealTime HAT
 * [Using the Real-Time HAT™](https://github.com/InnoRoute/RealtimeHAT/wiki/Using-the-RT-HAT)
