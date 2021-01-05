@@ -1,11 +1,11 @@
-# Welcome to the RealtimeHAT wiki!
+# Welcome to the Real-Time HAT™ wiki!
 
 **## Content**
 * [Welcome](https://github.com/InnoRoute/RealtimeHAT/wiki/Welcome-to-the-RealtimeHAT-wiki)
-* [First Steps with your RealTime HAT](https://github.com/InnoRoute/RealtimeHAT/wiki/First-Steps-with-your-Realtime-HAT)
+* [First Steps with your Real-Time HAT™](https://github.com/InnoRoute/RealtimeHAT/wiki/First-Steps-with-your-Realtime-HAT)
 <br />First Steps for setting up you RealTime HAT
-* [Using the RealTime HAT](https://github.com/InnoRoute/RealtimeHAT/wiki/Using-the-RT-HAT)
-<br />Work with the RealTime-HAT
+* [Using the Real-Time HAT™](https://github.com/InnoRoute/RealtimeHAT/wiki/Using-the-RT-HAT)
+<br />Work with the Real-Time HAT™
 * [Hardware Description](https://github.com/InnoRoute/RealtimeHAT/wiki/Hardware-Description)
 <br />Detailed hardware description
 * [Packet install](https://github.com/InnoRoute/RealtimeHAT/wiki/Packet-install)
