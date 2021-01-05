@@ -1,5 +1,5 @@
 # Before you Start
-* The Realtime-HAT provides an Artix-FPGA with 3 Ethernetports and RaspberryPI Pinheader.
+* The Real-Time HAT™ provides an Artix-FPGA with 3 Ethernetports and RaspberryPI Pinheader.
 * The development of Software for the RT-HAT is currently done for Raspberry version 4. The provided software will not work with other Raspberry-Versions. (feel free to port the code ;) )
 
 # Mechanical Assembly
@@ -9,9 +9,9 @@ Start with a Raspberry Pi and put an extension connector on the 40-pin Raspberry
 ![ Raspberry Pi with mounted 40-pin extension Connector and Distance Holders
 ](pictures/rth_assembly1.jpg)
 
-Then place the Real-Time HAT on top and push gently down until the 40 pins of the GPIO extension traverse the surface-mount connector.
+Then place the Real-Time HAT™ on top and push gently down until the 40 pins of the GPIO extension traverse the surface-mount connector.
 
-![ Raspberry Pi with mounted Real-Time HAT
+![ Raspberry Pi with mounted Real-Time HAT™
 ](pictures/rth_assembly2.jpg)
 
 Take care that the downside pins of the RT-HAT not touching the Ethernet jacks of the RaspberryPI. The following figure shows the minimum distances used to stack the RT-HAT in combination with other HAT's e.g. the PoE-HAT.
@@ -29,7 +29,7 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
 * Bootup your Raspberry4 and login via ssh using `pi:raspberry` password. (The Raspberry is DHCP-client on eth0(don't use the HAT for Ethernet now!))
 * Change your password!
 * Run `/usr/share/InnoRoute/INR_selftest.sh` to bringup your HAT
-    * This script will load a selftest configuration to the FPGA and readout the current settings via SPI, the green light should light up at the RealTime-HAT.    
+    * This script will load a selftest configuration to the FPGA and readout the current settings via SPI, the green light should light up at the Real-Time HAT™.    
 
 # FPGA configuration update
 * run `/usr/share/InnoRoute/INR_update_bitstream.sh`
