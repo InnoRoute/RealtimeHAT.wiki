@@ -1,3 +1,4 @@
+short descriptions of the Realtime-HAT scripts placed in /usr/share/InnoRoute/
 ## `INR_update_bitstream.sh`
 Checks Git Repository `InnoRoute/RT-HAT-FPGA` for new Bitstream and if available flashes the new bitstream on the FPGA.
 If you restart the system or interrupt the power supply, the new Bitstream will no longer be flashed on the FPGA, but is stored at `/usr/share/innoRoute/user_bitstream.bit`.
