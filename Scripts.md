@@ -6,9 +6,9 @@ Bitstreams not intended for the specific HAT will not work.
 **If the FPGA is not configured, no Ethernet connection is possible**.
 ## `INR_selftest.sh`
 Selftests the HAT.
-Connect a short Ethernet patch cable between Port 1 of the Real-Time HAT and the Ethernet port of the Raspberry Pi.
+<!--- Connect a short Ethernet patch cable between Port 1 of the Real-Time HAT and the Ethernet port of the Raspberry Pi.
 Connect Port 2 of the Real-Time HAT™ via an Ethernet patch cable with your router.
-Your Real-Time HAT is now able to forward packets.
+Your Real-Time HAT is now able to forward packets. -->
 ## `INR2spi`
 Reads and writes register information of the FPGA over SPI.
 To use the reading mode, call the script with an address as a parameter e.g. `INR2spi 0x1234 # read from register 0x1234`
