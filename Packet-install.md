@@ -10,6 +10,7 @@ chmod +x install.sh
 This script installs the repository contents to the right places in your raspberry image.
 Check the script before running it!
 InnoRoute is not responsible for any data loss.
+
 Steps performed:
 * install custom kernel based on InnoRoutes extensions: https://github.com/InnoRoute/linux/tree/rpi-5.4.y
 * install InnoRoute scripts and configurations to /usr/share/InnoRoute/
