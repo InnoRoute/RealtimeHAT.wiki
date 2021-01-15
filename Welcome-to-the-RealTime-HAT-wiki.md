@@ -1,8 +1,8 @@
-## Realtime-HAT 
+## Real-Time HAT™ 
 
 <img src="pictures/rthatnewpic.jpg" alt="RealtimeHAT" width="50%"/>
 
-## Realtime-HAT automotive (with single pair ethernet)
+## Real-Time HAT™ automotive (with single pair ethernet)
 
 <img src="pictures/sp-eth-hat.png" alt="RealtimeHAT automotive" width="50%"/>
 
