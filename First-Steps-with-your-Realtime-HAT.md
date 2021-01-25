@@ -34,7 +34,8 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
 * Bootup your Raspberry4 and login via ssh using `pi:raspberry` password.
 * Change your password!
 * Run `/usr/share/InnoRoute/INR_selftest.sh` to bringup your HAT
-    * This script will load a selftest configuration to the FPGA and readout the current settings via SPI and check the Ethernet connectors.  
+    * This script will load a selftest configuration to the FPGA and readout the current settings via SPI and check the Ethernet connectors.
+    * You will need two (short) ethernet cables to run the network test.  
 
 # FPGA configuration update
 * run `/usr/share/InnoRoute/INR_update_bitstream.sh`
