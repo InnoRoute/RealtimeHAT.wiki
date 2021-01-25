@@ -24,13 +24,17 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
     * see https://www.raspberrypi.org/documentation/installation/installing-images/README.md for help with the software-image handling
 * Flash the Software image to an SD-card and mount it in you Raspberry with attached RT-HAT
 * Poweron your Raspberry, please note to use an USB-C-Powersource with minimum 10W and low ripple, the quality of the Power-source and the USB-cable can affect your setup negatively.
+
+# Headless network configuration
+
+* it is recommended to use an wifi-connection to your Raspberry for management purposes. See https://www.raspberrypi.org/documentation/configuration/wireless/headless.md for help.
     
 # Firstboot
     
-* Bootup your Raspberry4 and login via ssh using `pi:raspberry` password. (The Raspberry is DHCP-client on eth0(don't use the HAT for Ethernet now!))
+* Bootup your Raspberry4 and login via ssh using `pi:raspberry` password.
 * Change your password!
 * Run `/usr/share/InnoRoute/INR_selftest.sh` to bringup your HAT
-    * This script will load a selftest configuration to the FPGA and readout the current settings via SPI, the green light should light up at the Real-Time HAT™. (Note: at HAT version 1.1 this LED is not mounted, the successfully FPGA programming can be checked using the INR_FPGA_state.sh script.)   
+    * This script will load a selftest configuration to the FPGA and readout the current settings via SPI and check the Ethernet connectors.  
 
 # FPGA configuration update
 * run `/usr/share/InnoRoute/INR_update_bitstream.sh`
