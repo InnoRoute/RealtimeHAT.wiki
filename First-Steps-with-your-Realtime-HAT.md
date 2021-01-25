@@ -27,7 +27,7 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
 
 # Headless network configuration
 
-* it is recommended to use an wifi-connection to your Raspberry for management purposes. See https://www.raspberrypi.org/documentation/configuration/wireless/headless.md for help.
+* it is recommended to use an wifi-connection to your Raspberry for management purposes. See https://www.raspberrypi.org/documentation/configuration/wireless/headless.md or https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md for help.
     
 # Firstboot
     
