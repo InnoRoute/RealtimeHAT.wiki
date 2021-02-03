@@ -18,17 +18,17 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
 
 ![RT-HAT distances in side view](pictures/rth_mech1.jpg)
 * Note: 19mm is the calculated minimum distance, 20mm might be better, please ensure there is no electrical contact between HAT and Raspberry.
+## Cooling (optional)
+![Example picture for cooling](pictures/RaspiHATfan.jpg)
+* Depending on you application maybe cooling is an good option.
+* A RealTime-HAT case with cooling option will be available soon.
+
 # Software preparation
 * Download the current RT-HAT reference image from the InnoRoute website: https://my.hidrive.com/share/3ugldbuowd (there might be several files, use the one with the highest number and highest release version)
     * To include the RT-HAT tools into an common RaspberryOS-Image follow the Steps in [Packet-install](https://github.com/InnoRoute/RealtimeHAT/wiki/Packet-install)
     * see https://www.raspberrypi.org/documentation/installation/installing-images/README.md for help with the software-image handling
 * Flash the Software image to an SD-card and mount it in you Raspberry with attached RT-HAT
 * Poweron your Raspberry, please note to use an USB-C-Powersource with minimum 10W and low ripple, the quality of the Power-source and the USB-cable can affect your setup negatively.
-
-## Cooling (optional)
-![Example picture for cooling](pictures/RaspiHATfan.jpg)
-* Depending on you application maybe cooling is an good option.
-* A RealTime-HAT case with cooling option will be available soon.
 
 # Headless network configuration
 
