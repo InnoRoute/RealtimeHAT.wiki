@@ -6,4 +6,8 @@ Once a new Image was downloaded or the Update-script was launched, the RPI is av
 ### Activating the HAT's network function.
 The network function of the HAT depends on the loaded FPGA configuration. The actual FPGA configuration is loaded during startup automatically by the script `/etc/init.d/INR_FPGA_load`. To activate the automatic FPGA configuration the file `/usr/share/InnoRoute/user_bitstream.bit` is required. To download/update your personal FPGA configuration the script /usr/share/InnoRoute/INR_update_bitstream.sh needs to be launched. This will download your `user_bitstream.bit` and activate the automatic load during startup.
 
+#### Used kernel modules
+By successfully loading your `user_bitstream.bit` the Realtime-HAT network driver is activated by loading the _INR_RTHAT_ kernel module.
+This Module is an DSA network extension providing two interfaces `RT0` and `RT2` on top of `eth0`. If the DSA module is loaded the `eth0` network interface will not work for other connections, please ensure you are connected via wifi.
+
 ## Network access using the RealTime-HAT
