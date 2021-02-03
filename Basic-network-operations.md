@@ -11,6 +11,6 @@ By successfully loading your `user_bitstream.bit` the Realtime-HAT network drive
 This Module is an DSA network extension providing two interfaces `RT0` and `RT2` on top of `eth0`. If the DSA module is loaded the `eth0` network interface will not work for other connections, please ensure you are connected via wifi.
 
 ## Network access using the RealTime-HAT
-To use the RealTime-HAT network functions the middle interface of the HAT #1 needs to be connected to the Raspberries network interface. If a FPGA design with activated network is loaded and the _INR_RTHAT_ kernel module is loaded, the interfaces `RT0` and `RT2` can be handled as normal network interfaces. They correspond with the physical interfaces on your RealTime-HAT. You can request a DHCP addresses, bridge them, use PTP etc.
+To use the RealTime-HAT network functions the middle interface of the HAT #1 needs to be connected to the Raspberries network interface. If a FPGA design with activated network is loaded and the _INR_RTHAT_ kernel module is loaded, the interfaces `RT0` and `RT2` can be handled as normal network interfaces, they correspond with the physical interfaces #0 and #2 on your RealTime-HAT. You can request a DHCP addresses, bridge them, use PTP etc.
 
 * Note: in the actual Release-r0.2 the RealTime-HAt just supports 1GbE interface speed, 100M connections could not be established.
