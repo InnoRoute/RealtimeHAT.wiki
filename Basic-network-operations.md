@@ -1,4 +1,4 @@
-This tutorial require minimum release 0.2 of the codebase.
+This tutorial require minimum [release 0.2](https://github.com/InnoRoute/RealtimeHAT/wiki/Releases) of the codebase.
 
 ## Initial access to the RPI
 Once a new Image was downloaded or the Update-script was launched, the RPI is available via DHCP on its `eth0` interface. After running an update, the RealTime-HAT network connection is not available. In this mode its wise to ensure to have the wifi connection available as management interface for further steps.
