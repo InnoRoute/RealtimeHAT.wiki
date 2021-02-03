@@ -17,7 +17,7 @@ Then place the Real-Time HAT™ on top and push gently down until the 40 pins of
 Take care that the downside pins of the RT-HAT not touching the Ethernet jacks of the RaspberryPI. The following figure shows the minimum distances used to stack the RT-HAT in combination with other HAT's e.g. the PoE-HAT.
 
 ![RT-HAT distances in side view](pictures/rth_mech1.jpg)
-
+* Note: 19mm is the calculated minimum distance, 20mm might be better, please ensure there is no electrical contact between HAT and Raspberry.
 # Software preparation
 * Download the current RT-HAT reference image from the InnoRoute website: https://my.hidrive.com/share/3ugldbuowd (there might be several files, use the one with the highest number and highest release version)
     * To include the RT-HAT tools into an common RaspberryOS-Image follow the Steps in [Packet-install](https://github.com/InnoRoute/RealtimeHAT/wiki/Packet-install)
