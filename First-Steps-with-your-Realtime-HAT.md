@@ -25,6 +25,11 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
 * Flash the Software image to an SD-card and mount it in you Raspberry with attached RT-HAT
 * Poweron your Raspberry, please note to use an USB-C-Powersource with minimum 10W and low ripple, the quality of the Power-source and the USB-cable can affect your setup negatively.
 
+## Cooling (optional)
+![Example picture for cooling](pictures/RaspiHATfan.jpg)
+* Depending on you application maybe cooling is an good option.
+* A RealTime-HAT case with cooling option will be available soon.
+
 # Headless network configuration
 
 * it is recommended to use an wifi-connection to your Raspberry for management purposes. See https://www.raspberrypi.org/documentation/configuration/wireless/headless.md or https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md for help.
