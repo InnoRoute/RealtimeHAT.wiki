@@ -13,4 +13,4 @@ This Module is an DSA network extension providing two interfaces `RT0` and `RT2`
 ## Network access using the RealTime-HAT
 To use the RealTime-HAT network functions the middle interface of the HAT #1 needs to be connected to the Raspberries network interface. If a FPGA design with activated network is loaded and the _INR_RTHAT_ kernel module is loaded, the interfaces `RT0` and `RT2` can be handled as normal network interfaces, they correspond with the physical interfaces #0 and #2 on your RealTime-HAT. You can request a DHCP addresses, bridge them, use PTP etc.
 
-* Note: in the actual Release-r0.2 the RealTime-HAt just supports 1GbE interface speed, 100M connections could not be established.
+* Note: in the actual Release-r0.2 the RealTime-HAT just supports 1GbE interface speed, 100M connections could not be established.
