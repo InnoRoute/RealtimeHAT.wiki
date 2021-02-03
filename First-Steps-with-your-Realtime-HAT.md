@@ -19,7 +19,7 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
 ![RT-HAT distances in side view](pictures/rth_mech1.jpg)
 
 # Software preparation
-* Download the current RT-HAT reference image from the InnoRoute website: https://my.hidrive.com/share/3ugldbuowd
+* Download the current RT-HAT reference image from the InnoRoute website: https://my.hidrive.com/share/3ugldbuowd (there might be several files, use the one with the highest number and highest release version)
     * To include the RT-HAT tools into an common RaspberryOS-Image follow the Steps in [Packet-install](https://github.com/InnoRoute/RealtimeHAT/wiki/Packet-install)
     * see https://www.raspberrypi.org/documentation/installation/installing-images/README.md for help with the software-image handling
 * Flash the Software image to an SD-card and mount it in you Raspberry with attached RT-HAT
