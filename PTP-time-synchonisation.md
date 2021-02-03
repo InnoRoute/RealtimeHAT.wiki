@@ -1,1 +1,1 @@
-This tutorial require minimum [release r0.3](https://github.com/InnoRoute/RealtimeHAT/wiki/Releases) of the codebase. (which is currently under develpment, stay tuned)
+This tutorial require minimum [release r0.3](https://github.com/InnoRoute/RealtimeHAT/wiki/Releases) of the codebase. (which is currently under development, stay tuned)
