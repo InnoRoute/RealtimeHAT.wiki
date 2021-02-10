@@ -6,13 +6,13 @@ What to do if something is not working?
 * "cheap" pin-header: some pinheader have thin pins and don't work properly
    * Bad example: https://www.amazon.de/gp/product/B07PHBTTGV/ref=ppx_yo_dt_b_asin_title_o05_s00
    * Good example: https://www.amazon.de/gp/product/B07YDKX8SR/ref=ppx_od_dt_b_asin_title_s00
-   * you can order the pinheader with you head ;)
+   * you can order the pinheader with you HAT ;)
 
 ## Raspberry not booting
 If you attach a serial interface to the root-shell of your RPI you might see undervoltage-warnings and maybe the kernel stops booting during attaching the root-partition from MMC.
 ### possible causes
    * as you know for sure, the raspberry is picky in point of its power source. Your should test other usb-cables (yes sometimes its just the cable, especially cheap ones) and other power sources.
-   * you can order the power-adapter with you head ;)
+   * you can order the power-adapter with you HAT ;)
 
 
 
