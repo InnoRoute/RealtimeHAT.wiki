@@ -9,7 +9,7 @@ What to do if something is not working?
    * you can order the pinheader with you head ;)
 
 ## Raspberry not booting
-If you attach a serial interface to the root-shell of your RPI you might see undervoltage-warnings and maybe the kernel stops booting during attaching the root-partition form mmc.
+If you attach a serial interface to the root-shell of your RPI you might see undervoltage-warnings and maybe the kernel stops booting during attaching the root-partition form MMC.
 ### possible causes
    * as you know for sure, the raspberry is picky in point of its power source. Your should test other usb-cables (yes sometimes its just the cable, especially cheap ones) and other power sources.
    * you can order the power-adapter with you head ;)
