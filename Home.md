@@ -12,3 +12,8 @@
 <br />Integrating the RT-HAT tools into an common RaspberryOS-Image
 * [Scripts](https://github.com/InnoRoute/RealtimeHAT/wiki/Scripts)
 <br />Overview of important scripts
+* [Error cases](https://github.com/InnoRoute/RealtimeHAT/wiki/Sources-of-error)
+<br />what to do if something is not working...
+
+
+
