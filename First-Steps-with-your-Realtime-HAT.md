@@ -2,6 +2,13 @@
 * The Real-Time HAT™ provides an Artix-FPGA with 3 Ethernetports and RaspberryPI Pinheader.
 * The development of Software for the RT-HAT is currently done for Raspberry version 4. The provided software will not work with other Raspberry-Versions. (feel free to port the code ;) )
 
+#Video
+The following video shows the steps decribed in this tutorial
+ <video width="70%" controls>
+  <source src="https://innoroute.com/wp-content/uploads/2021/02/HATSetupTutorial.webm" type="video/webm">
+Your browser does not support the video tag.
+</video> 
+
 # Mechanical Assembly
 
 Start with a Raspberry Pi and put an extension connector on the 40-pin Raspberry GPIO connector as shown in Figure below. Add four distance holders with a length of 19mm minimum.
