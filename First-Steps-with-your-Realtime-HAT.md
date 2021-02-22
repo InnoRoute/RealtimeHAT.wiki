@@ -5,10 +5,9 @@
 # Video
 
 The following video shows the steps described in this tutorial.
-[![Watch the video](pictures/video.png)](https://innoroute.com/realtimehat-first-steps-tutorial/)
 
-<a href="https://innoroute.com/realtimehat-first-steps-tutorial/">
-        <img src="pictures/video.png" alt="My picture">
+<a href="https://innoroute.com/realtimehat-first-steps-tutorial/"  target="_blank">
+        <img src="pictures/video.png" alt="Video Tutorial">
       </a>
 
 # Mechanical Assembly
