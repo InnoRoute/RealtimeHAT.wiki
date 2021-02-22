@@ -8,6 +8,7 @@ The following video shows the steps decribed in this tutorial
   <source src="https://innoroute.com/wp-content/uploads/2021/02/HATSetupTutorial.webm" type="video/webm">
 Your browser does not support the video tag.
 </video> 
+<video src="https://innoroute.com/wp-content/uploads/2021/02/HATSetupTutorial.webm"></video>
 
 # Mechanical Assembly
 
