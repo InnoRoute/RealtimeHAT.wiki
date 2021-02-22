@@ -4,7 +4,7 @@
 
 #Video
 The following video shows the steps decribed in this tutorial
-
+[![Watch the video](pictures/video.png)](https://innoroute.com/realtimehat-first-steps-tutorial/)
 
 # Mechanical Assembly
 
