@@ -2,7 +2,7 @@ For each milestone in code development a release is created. A list including de
 
 https://github.com/InnoRoute/RealtimeHAT/releases
 
-## Unstable releases
+### Unstable releases
 
 * Unstable releases will be available as full image including the user_bitstream.bit (don't use update_bitstream.sh here)
 * They might contain the features you are waiting for, but have significant bugs (are mentioned in the dedicated tutorials)
