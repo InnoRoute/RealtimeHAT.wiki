@@ -40,6 +40,6 @@ sending: GET TIME_STATUS_NP
 
 #### Expected bugs:
 
-* ptp runs just for short time and shows fail state, maybe it resumes working
+* PTP runs just for short time and shows fail state, maybe it resumes working
 * crash of the ssh connection via wifi
 * full system crash
