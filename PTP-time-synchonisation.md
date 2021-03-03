@@ -8,7 +8,7 @@ This tutorial require minimum [release r0.3](https://github.com/InnoRoute/Realti
 * login via ssh or serial connection(115200 8N1)
 * Connect your PTP test-device to port RT0 and connect the middle port of the Real-Time-HAT to your RaspberryPI
 * The PTP process is automatically launched about 40s after boot and is listening on port RT0
-* Check the ptp status with: `sudo pmc -u -b 0 'GET PORT_DATA_SET' -f /usr/share/InnoRoute/ptp.conf&& sudo pmc -u -b 0 'GET TIME_STATUS_NP' -f /usr/share/InnoRoute/ptp.conf`
+* Check the ptp status with: `watch -n1 "sudo pmc -u -b 0 'GET PORT_DATA_SET' -f /usr/share/InnoRoute/ptp.conf&& sudo pmc -u -b 0 'GET TIME_STATUS_NP' -f /usr/share/InnoRoute/ptp.conf"`
 * The setup was tested with InnoRoute's TrustNode, if you using other ptp-clients you might have to adapt the config file `/usr/share/InnoRoute/ptp.conf`.
 
 #### The expected output is something like this:
