@@ -3,7 +3,7 @@ This tutorial require minimum [release r0.3](https://github.com/InnoRoute/Realti
  
 ### Steps to do:
 
-* download the r0.3_unstable image and flash it to your SD-card
+* [download](https://my.hidrive.com/share/gke1m-e3c0) the r0.3_unstable image and flash it to your SD-card
 * write your [headless](https://www.raspberrypi.org/documentation/configuration/wireless/headless.md) wifi config to the SD-card
 * login via ssh or serial connection(115200 8N1)
 * Connect your PTP test-device to port RT0 and connect the middle port of the Real-Time-HAT to your RaspberryPI
