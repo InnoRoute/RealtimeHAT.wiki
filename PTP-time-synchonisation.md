@@ -41,7 +41,7 @@ sending: GET TIME_STATUS_NP
 #### Expected bugs:
 
 * PTP runs just for short time and shows fail state, maybe it resumes working
-* crash of the ssh connection via wifi
-* full system crash
+* ~~crash of the ssh connection via wifi~~
+* ~~full system crash~~
 
 * "hard-reset" is your friend
