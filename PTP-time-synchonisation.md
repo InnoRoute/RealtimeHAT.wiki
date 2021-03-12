@@ -1,11 +1,9 @@
 This tutorial require minimum [release r0.3](https://github.com/InnoRoute/RealtimeHAT/wiki/Releases) of the codebase. 
-* Note: r0.3 is just available as unstable feature for now.
  
 ### Steps to do:
 
-* [download](https://my.hidrive.com/share/gke1m-e3c0) the r0.3_unstable image and flash it to your SD-card
+* [download](https://my.hidrive.com/share/3ugldbuowd) the r0.3 image and flash it to your SD-card
 * write your [headless](https://www.raspberrypi.org/documentation/configuration/wireless/headless.md) wifi config to the SD-card
-* login via ssh or serial connection(115200 8N1)
 * Connect your PTP test-device to port RT0 and connect the middle port of the Real-Time-HAT to your RaspberryPI
 * The PTP process is automatically launched about 40s after boot and is listening on port RT0
 * Check the ptp status with: `watch -n1 "sudo pmc -u -b 0 'GET PORT_DATA_SET' -f /usr/share/InnoRoute/ptp.conf&& sudo pmc -u -b 0 'GET TIME_STATUS_NP' -f /usr/share/InnoRoute/ptp.conf"`
@@ -40,8 +38,4 @@ sending: GET TIME_STATUS_NP
 
 #### Expected bugs:
 
-* PTP runs just for short time and shows fail state, maybe it resumes working
-* ~~crash of the ssh connection via wifi~~
-* ~~full system crash~~
-
-* "hard-reset" is your friend
+* its stable now :)
