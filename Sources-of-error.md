@@ -15,6 +15,8 @@ If you attach a serial interface to the root-shell of your RPI you might see und
 ### possible causes
    * as you know for sure, the raspberry is picky in point of its power source. Your should test other usb-cables (yes sometimes its just the cable, especially cheap ones) and other power sources.
    * you can order the power-adapter with you HAT ;)
+   * we suggest to use the official RPI4 power adapter
+
 
 
 
