@@ -1,4 +1,6 @@
 What to do if something is not working?
+## No SSH-connection via RT0 and RT2
+* The HAT reduces the available MTU to 1400 bytes, it does no segmentation of incoming packets. Make sure your ssh-client don't send oversized packets. `sudo ifconfig <your-interface> mtu 1400`
 
 ## No connection to FPGA
 * The configuration of the FPGA was not successful if it is not responding on the SPI interface. For testing you can manually read a part of the FPGA's device-id with `sudo /usr/share/InnoRoute/INR2spi 0x3C0C0200` if the return value is `0` something is wrong with your FPGA connection.
