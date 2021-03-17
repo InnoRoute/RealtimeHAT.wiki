@@ -17,6 +17,13 @@ If you attach a serial interface to the root-shell of your RPI you might see und
    * you can order the power-adapter with you HAT ;)
    * we suggest to use the official RPI4 power adapter
 
+# Known bugs
+
+* packets from external RT2 arrive at internal RT0
+* RT0 and RT2 have the same MAC address
+* sefltest not working on r3 images
+
+
 
 
 
