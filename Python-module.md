@@ -1,5 +1,5 @@
 * The python module enables the usage of the most realtimehat function within python3
-*The module is installed in all images beginning vrom r0.4, to install it manually run `pip3 install rt-hat-inr`
+* The module is installed in all images beginning from r0.4, to install it manually run `pip3 install rt-hat-inr`
 
 # Modules
 ## FPGA
