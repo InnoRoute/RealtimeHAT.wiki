@@ -52,8 +52,9 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
 
 # FPGA configuration update
 * run `/usr/share/InnoRoute/INR_update_bitstream.sh`
-    * the script will read your FPGA's id and download the newest FPGA configuration from https://github.com/InnoRoute/RT-HAT-FPGA
+    * the script will read your FPGA's ID and download the newest FPGA configuration from https://github.com/InnoRoute/RT-HAT-FPGA
     * the FPGA will be configured with the new file
+    * from now, the FPGA configuration will be loaded automatically after boot
      
 # Next Steps
 * To learn how to use your RT-HAT see [Using-the-RT-HAT](https://github.com/InnoRoute/RealtimeHAT/wiki/Using-the-RT-HAT).
