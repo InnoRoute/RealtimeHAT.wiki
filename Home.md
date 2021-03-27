@@ -16,7 +16,7 @@
 * [Error cases](https://github.com/InnoRoute/RealtimeHAT/wiki/Sources-of-error)
 <br />what to do if something is not working...
 * [Python module](https://github.com/InnoRoute/RealtimeHAT/wiki/Python-module)
-<br />control your realtimehat with python
+<br />control your RT-HAT with python
 
 
 
