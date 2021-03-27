@@ -16,6 +16,8 @@ If you attach a serial interface to the root-shell of your RPI you might see und
    * as you know for sure, the raspberry is picky in point of its power source. Your should test other usb-cables (yes sometimes its just the cable, especially cheap ones) and other power sources.
    * you can order the power-adapter with you HAT ;)
    * we suggest to use the official RPI4 power adapter
+## Problem with outgoing https requests:
+* The raspberry hardware and system clock are synchronized vie PTP. If the received time is to far away from now https requests may fail. As hotfix, the ntp-deamon can be enabled until next reboot: `sudo service systemd-timesyncd start`
 
 # Known bugs
 
