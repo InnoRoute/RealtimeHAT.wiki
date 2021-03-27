@@ -15,7 +15,7 @@
 <br />Overview of important scripts
 * [Error cases](https://github.com/InnoRoute/RealtimeHAT/wiki/Sources-of-error)
 <br />what to do if something is not working...
-* [Python bindings](https://github.com/InnoRoute/RealtimeHAT/wiki/Python-module)
+* [Python module](https://github.com/InnoRoute/RealtimeHAT/wiki/Python-module)
 <br />control your realtimehat with python
 
 
