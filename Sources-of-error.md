@@ -1,4 +1,8 @@
 What to do if something is not working?
+## Error on Register access
+* check your license [FPGA_license](https://github.com/InnoRoute/RT_HAT_python/wiki/Realtime-HAT-python-package#inr_fpga_license)
+* reset the FPGA
+
 ## No SSH-connection via RT0 and RT2
 * The HAT reduces the available MTU to 1400 bytes, it does no segmentation of incoming packets. Make sure your ssh-client don't send oversized packets. `sudo ifconfig <your-interface> mtu 1400`
 
