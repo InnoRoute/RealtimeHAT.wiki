@@ -1,4 +1,7 @@
 What to do if something is not working?
+
+## FPGA stops working during operation
+* check the chip temperature using `INR_FPGA_status`. (If the temperature was trigger the threshold of 75°C, you have to reset the chip first to enable the FPGA interface again)
 ## Error on Register access
 * check your license [FPGA_license](https://github.com/InnoRoute/RT_HAT_python/wiki/Realtime-HAT-python-package#inr_fpga_license)
 * reset the FPGA
