@@ -1,5 +1,6 @@
 * This tutorial require minimum image 0.46 https://my.hidrive.com/share/3ugldbuowd#$/
 * this is a very early try to enable the hardware acclerlated tx sheduling using the Earliest TxTime First scheduler
+* see https://tsn.readthedocs.io/qdiscs.html for more explanation
 
 ```sudo tc qdisc add dev RT0 parent root handle 100: taprio \
 num_tc 8 \
