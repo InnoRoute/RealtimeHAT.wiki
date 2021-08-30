@@ -20,4 +20,4 @@ sudo tc qdisc replace dev RT0 parent 100:6 etf delta 50000 clockid CLOCK_TAI off
 sudo tc qdisc replace dev RT0 parent 100:7 etf delta 50000 clockid CLOCK_TAI offload skip_sock_check
 sudo tc qdisc replace dev RT0 parent 100:8 etf delta 50000 clockid CLOCK_TAI offload skip_sock_check```
 
-* feel fre to try and report errors and measurements ;) 
+* feel free to try and report errors and measurements ;) 
