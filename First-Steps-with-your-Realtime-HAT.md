@@ -26,7 +26,7 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
 
 ![RT-HAT distances in side view](pictures/rth_mech1.jpg)
 * Note: 19mm is the calculated minimum distance, 20mm might be better, please ensure there is no electrical contact between HAT and Raspberry.
-## Cooling (optional)
+## Cooling (strongly recommended)
 ![Example picture for cooling](pictures/RaspiHATfan.jpg)
 * Depending on you application maybe cooling is an good option.
 * A RealTime-HAT case with cooling option will be available soon.
