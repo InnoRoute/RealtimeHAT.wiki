@@ -17,6 +17,9 @@
 <br />what to do if something is not working...
 * [Python module](https://github.com/InnoRoute/RealtimeHAT/wiki/Python-module)
 <br />control your RT-HAT with python
+* [Licensing and feature selection](https://github.com/InnoRoute/RealtimeHAT/wiki/Licensing-and-feature-selection)
+<br />enable the features you need
+
 
 
 
