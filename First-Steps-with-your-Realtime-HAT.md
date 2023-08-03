@@ -52,7 +52,7 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
     * You will need two (short) ethernet cables to run the network test.  
 
 # FPGA configuration update
-* run `/usr/share/InnoRoute/INR_update_bitstream.sh`
+* run `sudo INR_change_bitstream`
     * the script will read your FPGA's ID and download the newest FPGA configuration from https://github.com/InnoRoute/RT-HAT-FPGA
     * the FPGA will be configured with the new file
     * from now, the FPGA configuration will be loaded automatically after boot
