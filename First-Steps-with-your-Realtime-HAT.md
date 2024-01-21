@@ -33,7 +33,7 @@ Take care that the downside pins of the RT-HAT not touching the Ethernet jacks o
 * It is strongly recommended to keep the FPGA temperature below 60°C. If the temperature reaches 75°C the FPGA will disable features to protect the hardware.
 ![Example picture for cooling](pictures/RaspiHATfan2.jpg)
 # Software preparation
-* Download the current RT-HAT reference image from the InnoRoute website: https://my.hidrive.com/share/3ugldbuowd (there might be several files, use the one with the highest number and highest release version. Don't use images from the unstable folder.)
+* Download the current RT-HAT reference image from the InnoRoute website: https://my.hidrive.com/share/0nvmqx2dcf (there might be several files, use the one with the highest number and highest release version. Don't use images from the unstable folder.)
     * To include the RT-HAT tools into an common RaspberryOS-Image follow the Steps in [Packet-install](https://github.com/InnoRoute/RealtimeHAT/wiki/Packet-install)
     * see https://www.raspberrypi.org/documentation/installation/installing-images/README.md for help with the software-image handling
 * Flash the Software image to an SD-card and mount it in you Raspberry with attached RT-HAT
