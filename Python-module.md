@@ -7,11 +7,11 @@
 * This module gives you access to the FPGA registers
 
 ## TAS
-* This module control the 802.1 Qbv TimeAwareShaper on the hat
-* note: under construction will be available soon
+* This module control the 802.1 Qbv TimeAwareShaper on the TAT
+* The TAS is only available in the FPGA if UC1 is selcted in INR_change_bitstream
 
 ## FLOWCACHE
 * This module control the Flowcache for hardware matching packets on the FPGA
-* note: under construction will be available soon
+* The TAS is only available in the FPGA if UC1 is selcted in INR_change_bitstream
 
 more documentation: [here](https://github.com/InnoRoute/RT_HAT_python/wiki/Realtime-HAT-python-package)
